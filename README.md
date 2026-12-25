@@ -1,8 +1,5 @@
-h1 align="center">Hi, I'm Renny Garces</h1>
+<h1 align="center">Hi, I'm Renny Garces</h1>
 <h3 align="center">Trilingual IT Support Specialist · Spanish educator · Builder of language-learning tools</h3>
-<p align="center">
-  Venezuelan living in Curitiba, Brazil. I work in IT support and customer service in Spanish, Portuguese and English, and I build free tools to learn Spanish through short stories: listen, read, pronounce.
-</p>
 <p align="center">
   <a href="https://learn.lingolisten.uk/"><strong>Learn Spanish with Lingo Listen</strong></a> ·
   <a href="https://www.linkedin.com/in/rennygarces/">LinkedIn</a> ·
@@ -22,11 +19,6 @@ e-librito — Spanish roadmap for young learners, all ages.
 Dice — Spanish pronunciation game.
 Podcast app — free podcast app for language learning, no subscription and no login needed to listen.
 Spanish keyboard — Spanish keyboard and alphabet practice.
-Languages
-Spanish — native
-Portuguese — fluent
-English — fluent
-French — learning
 Languages and tools
 <p align="left">
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
